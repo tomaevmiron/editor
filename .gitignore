@@ -1,0 +1,14 @@
+# Vídeos, fotos y dependencias: no se suben a GitHub (el repo es público)
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.heic
+node_modules/
+edit/
+out/
