@@ -1,7 +1,7 @@
-{
- "project_root": "C:/Users/miron/Documents/CLAUDE WEBS/editor",
- "remotion_dir": "C:/Users/miron/Documents/CLAUDE WEBS/editor/remotion",
- "assets_dir": "",
- "face_model": "",
- "last_seen_version": "1.6.1"
+﻿{
+    "project_root":  "C:/Users/miron/Documents/CLAUDE WEBS/editor",
+    "remotion_dir":  "C:/Users/miron/Documents/CLAUDE WEBS/editor/remotion",
+    "assets_dir":  "",
+    "face_model":  "C:/Users/miron/Documents/CLAUDE WEBS/editor/models/face_detection_yunet_2023mar.onnx",
+    "last_seen_version":  "1.6.1"
 }

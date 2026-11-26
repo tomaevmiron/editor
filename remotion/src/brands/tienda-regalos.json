@@ -1,0 +1,64 @@
+{
+ "slug": "tienda-regalos",
+ "name": "Tienda de Regalos",
+ "tagline": "",
+ "colors": {
+  "primary": "#1C1A1A",
+  "accent": "#E2725B",
+  "light": "#F6E3DA",
+  "text_on_primary": "#F6E3DA",
+  "text_on_accent": "#1C1A1A",
+  "extra": {
+   "c1": "#F2A7A0"
+  }
+ },
+ "fonts": {
+  "heading": {
+   "family": "Bebas Neue",
+   "weights": [
+    600,
+    700,
+    800
+   ],
+   "source": "google"
+  },
+  "body": {
+   "family": "Manrope",
+   "weights": [
+    500,
+    600,
+    700
+   ],
+   "source": "google"
+  }
+ },
+ "logos": {},
+ "motion": "lively",
+ "tone": {
+  "preset": "friendly",
+  "label": "Lively, friendly",
+  "loudness": "lively",
+  "overshoot": true,
+  "shake": false,
+  "scene_tone": "punchy",
+  "scene_tones": [
+   "punchy",
+   "feature",
+   "calm",
+   "deadpan"
+  ],
+  "full_scenes_max": 2,
+  "transitions": [
+   "cut",
+   "fade",
+   "whip",
+   "slide",
+   "flash"
+  ],
+  "flash_max": 2,
+  "whip_max": 4,
+  "sfx": "moderate"
+ },
+ "subtitles_default": "accent",
+ "style_default": "marker"
+}
